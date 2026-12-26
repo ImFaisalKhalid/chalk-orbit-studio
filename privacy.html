@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Chalk Orbit Studio</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+        background: #0f1012;
+        color: #f2f3f5;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px;
+      }
+      h1 {
+        font-size: 1.75rem;
+        margin: 0 0 6px;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        font-size: 1.05rem;
+        margin: 28px 0 8px;
+      }
+      p,
+      li {
+        color: #b4b9c4;
+      }
+      .meta {
+        font-size: 0.875rem;
+        color: #8b92a0;
+        margin-bottom: 28px;
+      }
+      a {
+        color: #828df8;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./">&larr; Chalk Orbit Studio</a></p>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 26, 2026</div>
+
+      <p>
+        Chalk Orbit Studio ("the App") is a private, self-hosted video production and publishing utility operated solely
+        by its owner to manage original content on connected social media accounts (YouTube, TikTok, Instagram, and
+        Facebook). The App is not offered as a public multi-user service.
+      </p>
+
+      <h2>1. Data Accessed via Official APIs</h2>
+      <p>
+        When the owner authorizes a platform account through official OAuth flows (including Google / YouTube Data API
+        v3, TikTok Content Posting API, and Meta Graph API), the App accesses only the minimum scopes requested:
+      </p>
+      <ul>
+        <li>Basic channel/profile identifier (channel name, handle, and account ID).</li>
+        <li>Permission to upload videos, thumbnails, titles, descriptions, and AI-generated content disclosures.</li>
+        <li>Read-only video performance metrics (views, likes, comments) for the owner's own published videos.</li>
+      </ul>
+
+      <h2>2. How Data Is Stored &amp; Used</h2>
+      <ul>
+        <li>
+          OAuth access tokens, refresh tokens, and publishing metadata are stored strictly locally on the owner's
+          personal machine in a local SQLite database and <code>.env</code> file.
+        </li>
+        <li>No data is transmitted to third-party servers, sold, rented, or used for advertising.</li>
+        <li>
+          The App's use and transfer of information received from Google APIs strictly adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">
+            Google API Services User Data Policy
+          </a>
+          , including the Limited Use requirements.
+        </li>
+      </ul>
+
+      <h2>3. Revoking Access &amp; Data Deletion</h2>
+      <p>
+        Access can be revoked at any time from the App's Accounts panel (removing the local token immediately) or
+        directly from your Google Account Security settings, TikTok App permissions, or Meta Business Integrations.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        For privacy inquiries regarding Chalk Orbit Studio, contact the developer email listed on the OAuth consent
+        screen or via <a href="https://github.com/ImFaisalKhalid/omni-animation-studio">GitHub</a>.
+      </p>
+    </main>
+  </body>
+</html>
